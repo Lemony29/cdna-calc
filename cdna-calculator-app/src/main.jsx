@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/react'
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 
@@ -8,5 +9,7 @@ import './i18n'; // Importa e executa nosso arquivo de configuração
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <App />
+    {/* Contador de visitas e origem (Vercel Web Analytics — sem cookies) */}
+    <Analytics />
   </StrictMode>,
 )
